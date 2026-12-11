@@ -1,0 +1,5 @@
+An Operating System is system software that manages computer hardware and software resources.
+It acts as an interface between the user and the computer hardware.
+It manages memory, files, processes and input/output devices.
+It helps users run different applications and programs smoothly.
+Examples of Operating Systems are Windows, Linux, UNIX, macOS and Android.

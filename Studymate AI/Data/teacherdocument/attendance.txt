@@ -1,0 +1,21 @@
+Student Attendance Details
+Arun Kumar - 90%
+Priya - 85%
+Deepika - 78%
+Divya - 92%
+Sanjay - 88%
+Harini - 95%
+Vignesh - 82%
+Nithya - 89%
+Rahul - 76%
+Keerthana - 94%
+Ajay - 86%
+Swetha - 61%
+Praveen - 80%
+Anitha - 87%
+Naveen - 93%
+Dharani - 84%
+Bhuvana - 89%
+Bavana - 96%
+Monisha- 88%
+Kavya - 90%s

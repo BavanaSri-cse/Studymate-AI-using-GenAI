@@ -1,0 +1,17 @@
+
+Unit 1 & Unit 2 – Combined Internal Questions
+Define Operating System and explain its functions.
+Explain the different types of Operating Systems.
+What are the components of an Operating System?
+Explain the objectives of an Operating System.
+What is a kernel? Explain its functions.
+Define process and explain the process states.
+What is Process Control Block (PCB)?
+Explain CPU scheduling and its algorithms.
+Differentiate between process and thread.
+What is context switching?
+Explain process synchronization.
+What are system calls? Explain their types.
+Differentiate between multiprogramming and multitasking.
+Explain batch processing and time-sharing systems.
+Explain memory management in an Operating System.

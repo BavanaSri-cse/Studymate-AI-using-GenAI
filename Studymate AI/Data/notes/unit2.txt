@@ -1,0 +1,5 @@
+A process is a program that is currently running in a computer.
+Process management is used to create, execute and terminate processes.
+CPU scheduling decides which process gets the CPU for execution.
+A thread is the smallest unit of execution within a process.
+Process synchronization helps multiple processes work together without conflicts.

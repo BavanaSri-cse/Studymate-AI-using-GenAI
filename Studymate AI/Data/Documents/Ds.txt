@@ -1,0 +1,5 @@
+Data Structure (DS) is a way of organizing and storing data in a computer. It helps to access, manage, insert, delete and modify data efficiently.&#x20;
+There are two main types of data structures:
+Linear Data Structure: Data is arranged in a sequential order. Examples: Array, Linked List, Stack and Queue.
+Non-Linear Data Structure: Data is arranged in a hierarchical or interconnected manner. Examples: Tree and Graph.
+Data Structures help to improve program efficiency, reduce execution time and manage large amounts of data effectively.

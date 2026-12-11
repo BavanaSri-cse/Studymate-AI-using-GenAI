@@ -1,0 +1,45 @@
+CSE WEEKLY TIMETABLE
+
+Class: CSE - 2nd Year
+Working Days: Monday to Friday
+
+MONDAY
+09:00 - 10:00  Data Structures
+10:00 - 11:00  Java Programming
+11:15 - 12:15  Database Management Systems
+01:00 - 02:00  Computer Networks
+02:00 - 03:00  Python Programming
+03:00 - 04:00  DS Lab
+
+TUESDAY
+09:00 - 10:00  Java Programming
+10:00 - 11:00  Data Structures
+11:15 - 12:15  Operating Systems
+01:00 - 02:00  DBMS
+02:00 - 03:00  Mathematics
+03:00 - 04:00  Library
+
+WEDNESDAY
+09:00 - 10:00  Computer Networks
+10:00 - 11:00  Python Programming
+11:15 - 12:15  Java Programming
+01:00 - 02:00  Data Structures
+02:00 - 04:00  Java Programming Lab
+
+THURSDAY
+09:00 - 10:00  DBMS
+10:00 - 11:00  Operating Systems
+11:15 - 12:15  Mathematics
+01:00 - 02:00  Computer Networks
+02:00 - 04:00  Python Programming Lab
+
+FRIDAY
+09:00 - 10:00  Data Structures
+10:00 - 11:00  Java Programming
+11:15 - 12:15  DBMS
+01:00 - 02:00  Operating Systems
+02:00 - 03:00  Aptitude Training
+03:00 - 04:00  Mentoring
+
+SATURDAY
+Holiday

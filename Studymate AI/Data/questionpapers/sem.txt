@@ -1,0 +1,16 @@
+Unit 1 & Unit 2 – Important Semester Exam Questions
+Define Operating System and explain its functions in detail.
+Explain the different types of Operating Systems with examples.
+Explain the structure and components of an Operating System.
+Discuss the objectives and services of an Operating System.
+Explain system calls and their types with examples.
+Explain process management and different process states with a diagram.
+Describe Process Control Block (PCB) and its functions.
+Explain CPU scheduling algorithms with examples.
+Differentiate between process and thread.
+Explain context switching and its importance.
+Discuss process synchronization and its requirements.
+Explain inter-process communication (IPC).
+Compare multiprogramming, multitasking and multiprocessing.
+Explain batch processing and time-sharing operating systems.
+Explain the role and functions of the kernel.

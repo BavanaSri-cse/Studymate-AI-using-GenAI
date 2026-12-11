@@ -1,0 +1,10 @@
+Java Programming Language
+Java is a high-level, object-oriented and platform-independent programming language developed by James Gosling at Sun Microsystems in 1995.
+It is widely used for developing desktop applications, web applications, mobile applications and enterprise software.
+Java follows the principle of Write Once, Run Anywhere (WORA),
+which means a Java program can run on different operating systems with the help of JVM (Java Virtual Machine).
+Java is simple, secure, robust and supports multithreading.
+It uses object-oriented programming concepts such as Encapsulation, Inheritance,
+Polymorphism and Abstraction to make programs reusable and easy to maintain.
+Java programs are compiled into bytecode, which is executed by the JVM.
+Java is also used in banking applications, Android development, cloud-based applications and large-scale software systems.
